@@ -1,1 +1,54 @@
+# Clacky-related configuration
+.clackyai/
+
+# Emacs specific files
+*~
+\#*\#
+.\#*
+*.elc
+*.rel
+*.fas
+*.lib
+*.mem
+*.x86f
+*.sparcf
+*.ufasl
+*.dfsl
+*.pfsl
+*.d64fsl
+*.p64fsl
+*.lx64fsl
+*.lx32fsl
+*.dx64fsl
+*.dx32fsl
+*.fx64fsl
+*.fx32fsl
+.emacs.desktop
+.emacs.desktop.lock
+*.log
+\#*
+.\#*
+
+# Emacs auto-backup files
+*~
+
+# Emacs lock files
+.#*
+
+# Package manager files
+elpa/
+quelpa/
+straight/
+
+# Temporary files  
+*.tmp
+*.temp
+
+# OS specific files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
